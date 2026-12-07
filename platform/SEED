@@ -11,7 +11,7 @@ f65af401ac28ff03d2b720abb92937f06b6eb4eb51129f7a524993f5c06d542a  catalog/trade-
 da76bc1906a3fb4a884bc42177cf449254de935d1afbc326d4c879dfa673705e  catalog/trade-ticket-check/step-2-prices.md
 e2eacafcf96524a16e74928f2aeee74c40ad67e309748c9c44bd38a825d2d272  catalog/trade-ticket-check/step-2b-rules.md
 af8ec9296f0ce7d5c2eabced396fdee7576f1013686b4babd05336016157c2bd  catalog/trade-ticket-check/step-3a-policies.md
-fee21bc1d28edff89292f0d42aa807e383b038283e42df43daa13850d77490a0  catalog/trade-ticket-check/step-3b-checks.md
+fc9ffddab6e73e4b83675b72884d83dc991ba2efed4c7c42b549d274994b40db  catalog/trade-ticket-check/step-3b-checks.md
 a186b325f0d2212d58dbba30abd0420842d0541952d3e57cc1110388f5fbd35b  examples/alert-triage/app/app.yaml
 a32bde0271b437f18844c37fbe2eafc25c81c8edbee83f1c9e7c241b5a43619c  examples/alert-triage/app/data/assets.csv
 6479eaead3c85f1276bf0458cc7d9409e87808012c292c3b83975e97c28520b6  examples/alert-triage/app/data/vpn-lockout.log
