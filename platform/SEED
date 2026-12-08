@@ -12,10 +12,10 @@ dba81a05738c5a79b8d90c522091b8c2d61fe643f2f51b3690efb088097fd75f  catalog/trade-
 9b14f5b05e95dd51b57b06cb1ad6a47cc3174e7de5ed5e346eed855cdb07c27d  catalog/trade-ticket-check/data/ticket-0401-fat-finger.txt
 9c2eabafa8b3e28bdb8df2e80c52acc4b69651d58943f81bb60b147af6b49b58  catalog/trade-ticket-check/data/ticket-0402-over-limit.txt
 772c0677cb05b12dddc912bb96142793188edcd6fee01ad5db2e4a66d822c7a3  catalog/trade-ticket-check/data/ticket-0403-normal.txt
-76be3d854a15647773bb009f0452a842eedb82392ab2657d99d50e9756b5b559  catalog/trade-ticket-check/step-1-build.md
-88d76934b2640feee22f9ee4db3c778f3dde25163dbb018e3b9453929efa6dda  catalog/trade-ticket-check/step-2-prices.md
-778df3006297d66674385272b3f863728d5ed23b8b7e35931aff9b2783de545e  catalog/trade-ticket-check/step-3a-policies.md
-2a5c18300cdbc17ecd9d55df7ef4f82d3f9dbb4cac792112cb47e7f64854fec8  catalog/trade-ticket-check/step-3b-checks.md
+efacd0e6e7111fb18a7795c44ac1b807c79f1ebb8a986a45e27fe3f2c0b246c6  catalog/trade-ticket-check/step-1-build.md
+0f513542a2d7f2d26a68842314056b54a7abd7c46240967bdba692f018867f4d  catalog/trade-ticket-check/step-2-prices.md
+19dceedcfbadd266d6554b1d802bb1f86da18f77ca77d3b49d3f5a1d5f776779  catalog/trade-ticket-check/step-3a-policies.md
+0fb5d886bf9df39e4b4d88c706c57384c4724b43e391192c47d24766af2f6617  catalog/trade-ticket-check/step-3b-checks.md
 a186b325f0d2212d58dbba30abd0420842d0541952d3e57cc1110388f5fbd35b  examples/alert-triage/app/app.yaml
 a32bde0271b437f18844c37fbe2eafc25c81c8edbee83f1c9e7c241b5a43619c  examples/alert-triage/app/data/assets.csv
 6479eaead3c85f1276bf0458cc7d9409e87808012c292c3b83975e97c28520b6  examples/alert-triage/app/data/vpn-lockout.log
