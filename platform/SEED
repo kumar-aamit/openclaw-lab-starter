@@ -31,7 +31,7 @@ dde357f7e6132305e6a1e51ed2e768a96a350a36a87b8a0bef10b9a1e254a890  catalog/trade-
 875df3535343339acc0e335095ce22dc0c3ba6545caa593192dfc10ef31e369e  catalog/trade-ticket-check/checkpoints/step-3a/knowledge/order-limits.md
 0c1bed9732591a5f38d01590df1af89079b7a52b55f9597c2cb8d65ca6f6da1f  catalog/trade-ticket-check/checkpoints/step-3a/knowledge/price-checks.md
 21ac925c014f615b789f90f2f06a3fd913c63fd9504fa4bf654eec1a2109b605  catalog/trade-ticket-check/checkpoints/step-3a/knowledge/restricted-instruments-and-client-identity.md
-bb4c7e0a4b4df44cc98aa7cba0953b50491dbedca839120e73310ed8f3126072  catalog/trade-ticket-check/checkpoints/step-3a/prompts/review.md
+641b46f54ec40e2a135e3689a0c6d19f364a3da017dfb9d2b39ceb8d6df9156d  catalog/trade-ticket-check/checkpoints/step-3a/prompts/review.md
 f87346323572d3ef183a745a2a5e8439e82abc56960a4916fd006e86bc48f2b4  catalog/trade-ticket-check/checkpoints/step-3a/screens/review.yaml
 dba81a05738c5a79b8d90c522091b8c2d61fe643f2f51b3690efb088097fd75f  catalog/trade-ticket-check/data/clients.csv
 54a26b52b02d12f28f4ad7aa84de47c10155442896497efc5c3fd72f7b4d39f2  catalog/trade-ticket-check/data/restricted.csv
@@ -41,9 +41,9 @@ dba81a05738c5a79b8d90c522091b8c2d61fe643f2f51b3690efb088097fd75f  catalog/trade-
 166ae6fea83ae317ba8ffe10586553af8e2033cbec1c9b310a2867a4172a852d  catalog/trade-ticket-check/hooks.py
 1b54e81e0d3924cbf37f1ddeec8a3382c5b2f6bedb8a913a4e90ba5eee3f51a9  catalog/trade-ticket-check/prompt-step-1.md
 718c6c2298a40cc1967760d56c3697d19efc503940861f3415e8c8918197d01a  catalog/trade-ticket-check/prompt-step-2.md
-bb4c7e0a4b4df44cc98aa7cba0953b50491dbedca839120e73310ed8f3126072  catalog/trade-ticket-check/prompt-step-3a.md
+641b46f54ec40e2a135e3689a0c6d19f364a3da017dfb9d2b39ceb8d6df9156d  catalog/trade-ticket-check/prompt-step-3a.md
 607b331252bf9ea6a842a07cf01ca6d9f75cd577a6019db8332c73f3985a3259  catalog/trade-ticket-check/review.yaml
-b7e53224375b2f698e790bf52abda48db7d2248c6a2ec020eaeca7bb8112fe01  catalog/trade-ticket-check/step-1-build.md
+85906d2697d6605b7f836ad998068eb1184df02094e4992049ab1c97b9e50e0e  catalog/trade-ticket-check/step-1-build.md
 4056c013cfb278bcbb185b61b700362953c23af964b42039c40ad3347fe01689  catalog/trade-ticket-check/step-2-prices.md
 dab6455203ecf660caf2455491666f1fe45d9ff84bd03105d30c3acbfe7bf8a8  catalog/trade-ticket-check/step-3a-policies.md
 a186b325f0d2212d58dbba30abd0420842d0541952d3e57cc1110388f5fbd35b  examples/alert-triage/app/app.yaml
